@@ -14,4 +14,5 @@ export type {
   ExecutionResult, 
   TaskState,
   ToolResult 
+export * from './ai-layer';
 } from './types';
