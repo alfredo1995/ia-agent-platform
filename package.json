@@ -1,0 +1,24 @@
+{
+  "name": "ia-agent-platform",
+  "version": "1.0.0",
+  "description": "Minhas Plataforma de IA Agent - Agente autônomo para desenvolvimento de software",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc build",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["ai", "agent", "software development", "autonomous"],
+  "author": "Alfredo Gomes",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "simple-git": "^3.22.0",
+    "litellm": "^0.23.0",
+    "tree-sitter": "^0.20.0",
+    "tree-sitter-javascript": "^0.20.0",
+    "tree-sitter-typescript": "^0.20.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
